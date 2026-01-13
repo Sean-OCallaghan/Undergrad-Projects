@@ -1,0 +1,24 @@
+.UploadCaptar {
+  position: absolute;
+  width: 250px;
+  height: 53px;
+  left: 18px;
+  top: 126px;
+
+  border: none;
+  background: #812130;
+  border-radius: 11px;
+}
+.CreateNew {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 22px;
+  /* identical to box height */
+
+  text-align: center;
+  text-transform: uppercase;
+
+  color: #ffffff;
+}

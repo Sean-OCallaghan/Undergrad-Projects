@@ -1,0 +1,129 @@
+.tableDiv {
+  border-radius: 10px;
+  overflow: scroll;
+  width: 100%;
+  min-height: 100vh;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  position: relative;
+  padding-top: 10%;
+  z-index: 1;
+}
+
+.tableDiv::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+  display: none;
+}
+
+.tableDiv::-webkit-scrollbar-track,
+.tableDiv::-webkit-scrollbar-thumb {
+  background-color: grey;
+  border-radius: 10px;
+}
+
+.tableDiv > div > table {
+  table-layout: auto;
+  color: #797878;
+  text-transform: uppercase;
+  background-color: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+
+.tableDiv > div > table > thead > tr > th {
+  text-align: left;
+  padding: 10px;
+  white-space: nowrap;
+}
+
+.relative-parent {
+  position: relative;
+
+  min-width: 1em;
+  width: min-content;
+  white-space: nowrap;
+}
+
+.relative-parent > .size-calibration {
+  visibility: hidden;
+  white-space: pre;
+}
+.relative-parent > .autosized-input {
+  width: 120px;
+}
+
+.relative-parent > .autosized-input:focus {
+  outline: none;
+}
+
+.relative-parent > .size-calibration,
+.relative-parent > .autosized-input {
+  padding: 0;
+  color: #322e44;
+}
+.PENDING {
+  font-weight: bold;
+  color: #f0b93a;
+  border-radius: 10px;
+  width: 50%;
+  padding: 10px;
+  text-align: center;
+  background-color: #FEF8EB;
+}
+
+.APPROVED {
+  font-weight: bold;
+  color: #00bc83;
+  border-radius: 10px;
+  width: 50%;
+  padding: 10px;
+  text-align: center;
+  background-color: #EBFAF5;
+}
+
+.REJECTED {
+  font-weight: bold;
+  color: #fd7d7d;
+  background-color: #fff5f5;
+  border-radius: 10px;
+  width: 50%;
+  padding: 10px;
+  text-align: center;
+}
+
+.buttonModalCables {
+  background-color: #812130; 
+  border: none;
+  color: white;
+  margin: 5px;
+  padding: 5px 5px;
+  border-radius: 5px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  position: relative;
+  z-index: 50;
+  
+}
+.grid-container {
+  width: 500px;
+  display: inline-grid;
+  grid-template-columns: 200px 200px;
+  padding: 5px;
+  position: relative;
+  z-index: 4;
+}
+.input {
+  box-sizing: border-box;
+  height: 39px;
+  width: 200px;
+  border: 2px solid #c4c4c4;
+  border-radius: 6px;
+  margin-left: 10px;
+  padding: 2px;
+  position: relative;
+  z-index: 4;
+}
+

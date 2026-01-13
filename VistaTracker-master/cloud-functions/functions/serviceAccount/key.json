@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "vistatracker-31f75",
+  "private_key_id": "7bfd10ca3e6ec394f326532d8a1ecc48bc8dea1c",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDG/9rYEYM1CMvU\ndX65Tqh4Ez+YECtmJtPYC6zVeiBVfW3U4oeriLoqAgQDnBD22cTaQmhyGI2fCciF\n3QXZGtJGYScNNsVaLzorpVSC1cmJH34y0oe55/NusioB/ub6UASt8hNGeryBmbIo\nyy+jbfVeszyaw7qZmcAvnkEho/uKF4IvMAn7Efn1wcf+FlgxF7iQJ+b/YfSGb92R\nkSxhKntAAAwlWnM7VQKOsBm0lsA7IpYnExKX1VhXuW1KV0Es4D41zOY5Qs0WNJLD\nyEpR1sCsWHKJLu6zUqZ7rrtuUxycUzULWCWGn4yU9ik+nTcafv3p5pQpcezmw3qf\n5bKZEbFvAgMBAAECggEALKuvfRRFT0jntIwhg8h/8eBkRKbQjzBFGrjYNd2h137+\nAi1Nxjg9jgOA0iyc9ETDNzl0B7SySdKg5EfOscMfE7RoV0OFvq5eUQDefTYvdOwQ\nYKk41YcXcrBk1KjbQbJnsoJmSEpx+We+ggDGc1nSHE2A2773KtbEOQw906bjZsZl\nzs75pENUbD0haJW/4q1ZWMyTa94qR8Oyz6zVmacCq1wt6Z9NHRn2clC2URfYQarf\nrPLqDJOJBaX97GQLNQ4Xt9LvSHEyJghrjdeIy4evzKzs9mgW/TZV+yM/Hmdp+0zh\nEi9MSnBY17e10H6L9XHfAlARvKfOKXalEoRd7+9EZQKBgQDocD1l9Z4r4lrXMRFt\nVLWfwitNhxk/SQlbMjNqY3lVywCGDnbrAoisUcpVusQcfNhgQLOVSjHQD3Mxl5pe\ngA2gxL8NtNcXDOPjs/w3gbzeOaQx3Y3kiEDEPGlPceTjA1oj39CRXZmFOiK0pkTJ\nzHcv4TXhIcJdP9GCEetncq24LQKBgQDbK+AXe9xA3NSeaRAmiAjlqw4KXu3B2S1+\nDyb0xLNcAPotRIUm2rL0xtpJe4DqsnahVsRLqEooRGTDOw1JZL/ygnPpWu+wp8eG\nXTSeUYPp+f7m6suJH42fFku1PAO41R+EgU2bSC/dichaUv6nekj7feVLR3yzPe5w\nFOiqsg8ViwKBgQC8Tbmf8TTbrnwTW4AXx4mATIhSPYF5oIzA4dF/fejdVSEueWdj\nimD44SX+/9hCj+2nRKN37WyfdvTGl2AK8MiZluqEix25Ycr5PGW2/hbpHV9kum1q\nV+vITnyuTMG2G5AaAgbwzRhDM07MdOrDZS6ljljc80GH09zB+AxyeRg9XQKBgHU+\nCUhGt9Hyz8JVzY/vIWNKl94wXdtexBk1Hc++EXxcAXiJuPjJ8QVEAq1gZdwmz5ML\nCUK3qcPUolpVkov6WzvtUPg57xJ/DhrwbR9r17coRpVccLjPqkC5+pHeotcTGyMU\n0GEKwqAt/oFi+Fq67aOq+yfD/A8eSBio9rWpPqx1AoGAeYGjVO0cJYMmSm6Vm2kq\nnlBWYjUulwduaSkKxa+8UnAM2CDmJPsjTgXHd3+7qWupF1+qxPFQwimw8rb9+UJJ\nQC+dRSTig0tv/WMpG+oHOL8Digq9K73OiSdfIHr/8YvF5+zWNq5f51S1hNhZwWUI\njWvNWOHSZQU0Ktg8hjgGk/I=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-53ou6@vistatracker-31f75.iam.gserviceaccount.com",
+  "client_id": "108759131907972091832",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-53ou6%40vistatracker-31f75.iam.gserviceaccount.com"
+}
